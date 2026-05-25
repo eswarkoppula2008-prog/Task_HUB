@@ -1,0 +1,12 @@
+.metadata/
+.idea/
+.vscode/
+node_modules/
+venv/
+__pycache__/
+*.log
+*.class
+target/
+build/
+dist/
+.env
